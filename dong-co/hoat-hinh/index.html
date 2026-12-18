@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Xưởng hoạt hình</title>
+<link rel="stylesheet" href="phong-chu/fonts.css">
+<style>html,body{margin:0;background:#111}canvas{display:block;width:100vw;height:auto;max-width:540px;margin:auto}</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+import { khoiDong } from './engine/bo-dung.js';
+const q = new URLSearchParams(location.search);
+const duAn = q.get('du_an') || 'du-an/mau';
+const lay = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
+const kb = await lay(`${duAn}/kich-ban.json`);
+if (q.get('canh')) kb.canh = kb.canh.filter((_, i) => q.get('canh').split(',').map(Number).includes(i));
+const tm = q.get('khong_giong') ? null : await lay(`${duAn}/giong/timing.json`);
+const bd = q.get('khong_giong') ? null : await lay(`${duAn}/giong/bien-do.json`);
+const { chonPhongCach } = await import('./engine/chon-phong-cach.js');
+const ten = q.get('phong_cach') || chonPhongCach(kb, await lay('phong-cach/chon.json'));
+const kieu = (await import(`./phong-cach/${ten}.js`)).default;
+// nạp đủ phông trước khi vẽ
+const p = kieu.phong || {};
+await Promise.all([p.tieuDe, p.than, 'BVP'].filter(Boolean).map((f) => document.fonts.load(`40px '${f}'`, 'Mẹo ặ')));
+await document.fonts.ready;
+const S = await khoiDong({ kb, tm: tm && tm.cau && tm.cau.length === kb.canh.length ? tm : null, kieu, bienDo: bd, canvas: document.getElementById('c') });
+window.DUR = S.tong;
+window.EV = S.EV;
+window.LICH = S.lich.ds.map(({ t0, t1, noi0, noi1, loai }) => ({ t0, t1, noi0, noi1, loai }));
+window.render = S.render;
+window.renderBia = S.renderBia;
+S.render(0);
+window.READY = true;
+if (q.get('xem')) { const t0 = performance.now(); const vong = () => { S.render(((performance.now() - t0) / 1000) % S.tong); requestAnimationFrame(vong); }; vong(); }
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "giong": {"kieu": "voice-skill", "ten_giong": "hai-dang", "toc_do": 1.05},
+  "canh": [
+    {"loi": "Xin chào cả nhà! Hôm nay mình thử một công cụ miễn phí."},
+    {"loi": "Chỉ cần dán văn bản vào, vài giây sau là có giọng đọc."}
+  ],
+  "ket": {"loi": "Thấy hay thì lưu lại để dùng dần nhé!"}
+}

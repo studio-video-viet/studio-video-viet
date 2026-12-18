@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "terminal",
+  "ten": "Dòng Lệnh",
+  "nhom": "cong-nghe",
+  "mo_ta": "Nền đen, chữ đơn cách xanh lá, con trỏ nhấp nháy. Như màn hình lập trình viên.",
+  "hop_voi": [
+    "lập trình",
+    "GitHub",
+    "mã nguồn",
+    "dòng lệnh",
+    "AI agent",
+    "tự động hoá"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0A0F0A",
+    "nen2": "#0F1A12",
+    "chu": "#D1FAE5",
+    "chu_phu": "#6EE7B7",
+    "nhan": "#22C55E",
+    "chu_tren_nhan": "#03140A",
+    "phu": "#0F1A12",
+    "chu_tren_phu": "#D1FAE5",
+    "khung": "#14532D",
+    "nut": "#22C55E",
+    "chu_tren_nut": "#03140A"
+  },
+  "phong_chu": {
+    "tieu_de": "JetBrainsMono-700.ttf",
+    "noi_dung": "JetBrainsMono-700.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "dong-ke"
+  },
+  "the": {
+    "bo_goc": 6,
+    "vien": 1,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "go-chu",
+    "chuyen_canh": "cat",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#000000",
+    "chu": "#D1FAE5",
+    "to": "#22C55E",
+    "so_tu_moi_dong": 6
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 56,
+    "mau": "cua-so-lenh"
+  },
+  "noi_dung": {
+    "giong_van": "Kỹ thuật nhưng dễ hiểu, chỉ đúng lệnh cần gõ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Một lệnh, {chu_de} chạy xong.",
+      "Repo này có {con_so} sao GitHub, vì sao?"
+    ],
+    "ket_mau": "Lệnh đầy đủ ở mô tả.",
+    "tranh": [
+      "thuật ngữ không giải thích"
+    ]
+  }
+}

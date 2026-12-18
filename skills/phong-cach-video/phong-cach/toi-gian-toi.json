@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "toi-gian-toi",
+  "ten": "Tối Giản Tối",
+  "nhom": "toi-gian",
+  "mo_ta": "Nền than chì, chữ trắng, nhấn xanh ngọc. Trông chuyên nghiệp, đỡ chói khi xem buổi tối.",
+  "hop_voi": [
+    "công nghệ",
+    "lập trình",
+    "phần mềm",
+    "AI",
+    "ứng dụng",
+    "ban đêm"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0F1115",
+    "nen2": "#1A1D24",
+    "chu": "#F5F7FA",
+    "chu_phu": "#A1A8B3",
+    "nhan": "#2DD4BF",
+    "chu_tren_nhan": "#06221E",
+    "phu": "#1C2028",
+    "chu_tren_phu": "#F5F7FA",
+    "khung": "#2A2F3A",
+    "nut": "#2DD4BF",
+    "chu_tren_nut": "#06221E"
+  },
+  "phong_chu": {
+    "tieu_de": "BeVietnamPro-800.ttf",
+    "noi_dung": "BeVietnamPro-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "chuyen-mau"
+  },
+  "the": {
+    "bo_goc": 28,
+    "vien": 1,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "hien-dan",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#000000",
+    "chu": "#FFFFFF",
+    "to": "#2DD4BF",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 80,
+    "mau": "tieu-de-to"
+  },
+  "noi_dung": {
+    "giong_van": "Điềm tĩnh, chắc chắn, ít tính từ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "{chu_de} làm được việc mà nhiều người chưa biết.",
+      "Một công cụ, một việc, làm rất tốt."
+    ],
+    "ket_mau": "Theo dõi để xem công cụ tiếp theo.",
+    "tranh": [
+      "chấm than liên tục"
+    ]
+  }
+}

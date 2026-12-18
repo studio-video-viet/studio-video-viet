@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "song-hoang-hon",
+  "ten": "Sóng Hoàng Hôn",
+  "nhom": "cong-nghe",
+  "mo_ta": "Phong cách retro thập niên 80: gradient cam hồng tím, lưới phối cảnh, chữ nghiêng.",
+  "hop_voi": [
+    "âm nhạc",
+    "game",
+    "retro",
+    "giải trí",
+    "AI tạo ảnh",
+    "sáng tạo"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#1A0B2E",
+    "nen2": "#4C1D95",
+    "chu": "#FFF1F2",
+    "chu_phu": "#F9A8D4",
+    "nhan": "#FB923C",
+    "chu_tren_nhan": "#1A0B2E",
+    "phu": "#2A1150",
+    "chu_tren_phu": "#FFF1F2",
+    "khung": "#F472B6",
+    "nut": "#FACC15",
+    "chu_tren_nut": "#1A0B2E"
+  },
+  "phong_chu": {
+    "tieu_de": "Kanit-800.ttf",
+    "noi_dung": "Prompt-700.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tia"
+  },
+  "the": {
+    "bo_goc": 12,
+    "vien": 2,
+    "bong": "phat-sang",
+    "nghieng": -4
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "lia",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "vien",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#1A0B2E",
+    "chu": "#FFFFFF",
+    "to": "#FACC15",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "tieu-de-to"
+  },
+  "noi_dung": {
+    "giong_van": "Vui, hoài niệm, nhiều năng lượng",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Năm 1985 mà có {chu_de} thì sao?",
+      "Đẹp như poster cũ, mà là AI làm."
+    ],
+    "ket_mau": "Lưu lại làm cảm hứng nhé.",
+    "tranh": [
+      "giọng nghiêm"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "phien_ban": 1,
+  "kenh": {
+    "ten_hien_thi": "@ten_kenh_cua_ban",
+    "nen_tang": ["youtube", "facebook"],
+    "da_co_kenh": { "youtube": true, "facebook": false }
+  },
+  "shopee": {
+    "da_co_affiliate": true,
+    "co_open_api": false,
+    "sub_id": { "youtube": "yt", "facebook": "fb" }
+  },
+  "nganh_hang": ["gia dụng"],
+  "anh_san_pham": "tu-chup",
+  "giong": { "kieu": "voice-skill", "ten_giong": "", "toc_do": 1.0 },
+  "giao_dien": { "mau_chinh": "#2563EB", "mau_nut": "#FFD400", "nhan_bia": "REVIEW THẬT" },
+  "do_dai_giay": 30,
+  "cach_gan_link": ["nut-tren-video", "binh-luan-ghim"],
+  "chu_nut_link": "Link ở bình luận ghim",
+  "cong_khai": "Mình có nhận hoa hồng nhỏ nếu bạn mua qua link",
+  "dang_bai": "tu-bam",
+  "duyet_kich_ban": true,
+  "nhac_nen": null,
+  "am_luong_nhac": 0.12
+}

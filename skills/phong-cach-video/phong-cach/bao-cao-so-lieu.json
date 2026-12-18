@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "bao-cao-so-lieu",
+  "ten": "Báo Cáo Số Liệu",
+  "nhom": "toi-gian",
+  "mo_ta": "Nền trắng xám, chữ không chân hình học, các ô số liệu lớn, màu xanh dương và cam.",
+  "hop_voi": [
+    "số liệu",
+    "thống kê",
+    "tài chính",
+    "so sánh giá",
+    "kết quả",
+    "thử nghiệm"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#F8FAFC",
+    "nen2": "#EEF2F7",
+    "chu": "#0F172A",
+    "chu_phu": "#475569",
+    "nhan": "#1D4ED8",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#0F172A",
+    "khung": "#CBD5E1",
+    "nut": "#EA580C",
+    "chu_tren_nut": "#111111"
+  },
+  "phong_chu": {
+    "tieu_de": "SpaceGrotesk-700.ttf",
+    "noi_dung": "Inter-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "luoi"
+  },
+  "the": {
+    "bo_goc": 16,
+    "vien": 1,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "cat",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#0F172A",
+    "chu": "#FFFFFF",
+    "to": "#FDBA74",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 64,
+    "mau": "o-so-lieu"
+  },
+  "noi_dung": {
+    "giong_van": "Khách quan, dẫn số liệu, có nguồn",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Mình đã thử {chu_de} trong {thoi_gian}. Đây là số liệu.",
+      "{con_so}: kết quả thật, không đoán."
+    ],
+    "ket_mau": "Số liệu chi tiết ở phần mô tả.",
+    "tranh": [
+      "số liệu không nguồn"
+    ]
+  }
+}

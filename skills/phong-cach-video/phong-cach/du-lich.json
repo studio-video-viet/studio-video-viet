@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "du-lich",
+  "ten": "Du Lịch",
+  "nhom": "chu-de",
+  "mo_ta": "Xanh biển, vàng nắng, san hô, chữ viết tay tự do. Vui, phóng khoáng.",
+  "hop_voi": [
+    "du lịch",
+    "vali",
+    "phụ kiện du lịch",
+    "biển",
+    "phượt",
+    "khách sạn"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#E6F7FF",
+    "nen2": "#FFF4D9",
+    "chu": "#0B2E4A",
+    "chu_phu": "#3D5A73",
+    "nhan": "#0096C7",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#0B2E4A",
+    "khung": "#90E0EF",
+    "nut": "#FF7F50",
+    "chu_tren_nut": "#1A1A1A"
+  },
+  "phong_chu": {
+    "tieu_de": "Pacifico-400.ttf",
+    "noi_dung": "Nunito-800.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "song"
+  },
+  "the": {
+    "bo_goc": 30,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "lia",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#0B2E4A",
+    "chu": "#FFFFFF",
+    "to": "#FFD166",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "khung-anh"
+  },
+  "noi_dung": {
+    "giong_van": "Phấn khởi, rủ rê",
+    "nhip_cau": "vua",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Đi {dia_diem} mang theo cái này.",
+      "Xếp vali {con_so} phút, gọn bất ngờ."
+    ],
+    "ket_mau": "Tag người bạn muốn đi cùng!",
+    "tranh": []
+  }
+}

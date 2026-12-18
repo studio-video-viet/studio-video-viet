@@ -1,0 +1,115 @@
+{
+ "ten": "nuoc-giat-omo",
+ "giong": "hai-dang",
+ "toc_do": 1.1,
+ "nhac_nen": "nhac-nen/nhac-cua-ban.mp3",
+ "canh": [
+  {
+   "anh": "2b24138d.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Đồ giặt sạch, thơm lâu",
+   "phu_de": "chỉ cần đổi đúng nước giặt",
+   "loi": "Gửi ai giặt máy mà muốn quần áo vừa sạch vừa thơm lâu, chỉ cần đổi đúng loại nước giặt."
+  },
+  {
+   "anh": "e19b51c0.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Giặt xong vẫn còn vệt?",
+   "phu_de": "phơi trời nồm lại ám mùi",
+   "loi": "Áo dính cà phê, nước sốt, giặt xong vẫn còn vệt mờ, phơi trời nồm thì ám mùi. Khó chịu lắm đúng không?"
+  },
+  {
+   "anh": "c88e7846.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Màn chắn kháng bẩn",
+   "phu_de": "xoáy bẩn, khử mùi hôi",
+   "loi": "OMO Matic có màn chắn kháng bẩn, hãng ghi là xoáy bay vết bẩn và loại bỏ mùi hôi.",
+   "doc": "Ô mô Ma tíc có màn chắn kháng bẩn, hãng ghi là xoáy bay vết bẩn và loại bỏ mùi hôi."
+  },
+  {
+   "anh": "8b7ad635.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Chính hãng Unilever",
+   "phu_de": "hoạt chất gốc thiên nhiên",
+   "loi": "Hoạt chất có nguồn gốc thiên nhiên, hàng chính hãng Unilever.",
+   "doc": "Hoạt chất có nguồn gốc thiên nhiên, hàng chính hãng Iu ni li vơ."
+  },
+  {
+   "anh": "dc9e8895.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Máy cửa trước",
+   "phu_de": "Oải hương · 2,6 kg",
+   "loi": "Máy cửa trước thì lấy can oải hương, mùi thơm dịu, dễ chịu."
+  },
+  {
+   "anh": "787769fe.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Máy cửa trên",
+   "phu_de": "Sạch thơm vượt trội · 2,7 kg",
+   "loi": "Máy cửa trên có can sạch thơm vượt trội, nặng 2,7 ký.",
+   "doc": "Máy cửa trên có can sạch thơm vượt trội, nặng hai ký bảy."
+  },
+  {
+   "anh": "46d74b54.jpg",
+   "cat": [
+    0,
+    609,
+    1080,
+    1689
+   ],
+   "tieu_de": "Mê thơm đậm?",
+   "phu_de": "Tinh dầu thơm · 2,6 kg",
+   "loi": "Còn ai mê mùi thơm đậm thì chọn bản tinh dầu thơm."
+  },
+  {
+   "anh": "75ed32c7.jpg",
+   "cat": [
+    0,
+    1170,
+    1080,
+    1850
+   ],
+   "tieu_de": "Đang giảm từ 166K",
+   "phu_de": "Bấm giỏ hàng bên dưới",
+   "loi": "Can to gần 3 ký, lúc mình xem đang giảm giá, chỉ từ 166 nghìn. Bấm giỏ hàng bên dưới, nhanh kẻo hết giờ giảm giá nha.",
+   "doc": "Can to gần ba ký, lúc mình xem đang giảm giá, chỉ từ một trăm sáu mươi sáu nghìn. Bấm giỏ hàng bên dưới, nhanh kẻo hết giờ giảm giá nha."
+  }
+ ],
+ "bia": {
+  "dong_1": "ĐỒ SẠCH, THƠM LÂU",
+  "dong_2": "chỉ cần đổi nước giặt",
+  "nhan_do": "OMO Matic · can gần 3 ký",
+  "nhan_duoi": "Đang giảm từ 166K",
+  "mau_chu": "#0d2a6b"
+ }
+}

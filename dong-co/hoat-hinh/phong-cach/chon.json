@@ -1,0 +1,11 @@
+{
+  "_ghi_chu": "Tự chọn phong cách khi kich-ban.json để \"phong_cach\": \"tu-dong\" (hoặc bỏ trống). Đếm từ khoá trong tiêu đề + chữ + lời đọc; phong cách có nhiều từ khớp nhất thắng, hoà thì lấy điểm cao hơn. Không khớp gì thì dùng mac_dinh. Điểm theo bảng chấm 03/12/2026.",
+  "mac_dinh": "nha-am",
+  "luat": [
+    { "phong_cach": "son-mai-tet", "diem": 32, "tu_khoa": ["tết", "năm mới", "lì xì", "giao thừa", "mâm ngũ quả", "bánh chưng", "đón xuân"] },
+    { "phong_cach": "truyen-tranh", "diem": 33, "tu_khoa": ["sốc", "bất ngờ", "sự thật", "ít ai biết", "sai lầm", "deal", "giảm giá", "flash sale", "sale", "rẻ bất ngờ", "đừng mua", "cảnh báo"] },
+    { "phong_cach": "but-sap", "diem": 33, "tu_khoa": ["cho bé", "của bé", "em bé", "trẻ em", "trẻ nhỏ", "con nhỏ", "mẹ bỉm", "sơ sinh", "mầm non", "đồ chơi"] },
+    { "phong_cach": "phim-cu", "diem": 31, "tu_khoa": ["ngày xưa", "hồi xưa", "ông bà", "thời bao cấp", "xưa và nay"] },
+    { "phong_cach": "giay-cat", "diem": 31, "tu_khoa": ["thủ công", "tự làm", "handmade", "trang trí", "quà tặng"] }
+  ]
+}

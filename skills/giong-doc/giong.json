@@ -1,0 +1,233 @@
+{
+ "_ghi_chu": "Giọng có sẵn của VieNeu-TTS v3 Turbo (Apache-2.0). 'ma' là mã dùng với --giong. 'goi_y' = đã nghe thử và khuyên dùng.",
+ "dong_co": "vieneu",
+ "phien_ban_toi_thieu": "3.8.0",
+ "mac_dinh": "hai-dang",
+ "giong": [
+  {
+   "ma": "hai-dang",
+   "ten": "Hải Đăng",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "adam-bua",
+   "ten": "Adam bựa",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.1
+  },
+  {
+   "ma": "thien-minh",
+   "ten": "Thiện Minh",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "kể chuyện",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "mai-anh",
+   "ten": "Mai Anh",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "tin tức",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "truc-ly",
+   "ten": "Trúc Ly",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "quang-son",
+   "ten": "Quang Sơn",
+   "gioi": "nam",
+   "vung": "Trung",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "ngoc-tran",
+   "ten": "Ngọc Trân",
+   "gioi": "nữ",
+   "vung": "Trung",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "adam",
+   "ten": "Adam",
+   "gioi": "nam",
+   "vung": "Nam",
+   "kieu": "tự nhiên",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "minh-triet",
+   "ten": "Minh Triết",
+   "gioi": "nam",
+   "vung": "Nam",
+   "kieu": "tin tức",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "thai-son",
+   "ten": "Thái Sơn",
+   "gioi": "nam",
+   "vung": "Nam",
+   "kieu": "kể chuyện",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "kim-thanh",
+   "ten": "Kim Thanh",
+   "gioi": "nữ",
+   "vung": "Nam",
+   "kieu": "kể chuyện",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "thuy-dung",
+   "ten": "Thùy Dung",
+   "gioi": "nữ",
+   "vung": "Nam",
+   "kieu": "tin tức",
+   "goi_y": true,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "minh-duc",
+   "ten": "Minh Đức",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tin tức",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "pham-tuyen",
+   "ten": "Phạm Tuyên",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "quoc-tuan",
+   "ten": "Quốc Tuấn",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "thanh-binh",
+   "ten": "Thanh Bình",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "thien-tam-duc",
+   "ten": "Thiền Tâm Đức",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "xuan-vinh",
+   "ten": "Xuân Vĩnh",
+   "gioi": "nam",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "doan-trang",
+   "ten": "Đoan Trang",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "ngoc-huyen",
+   "ten": "Ngọc Huyền",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "tự nhiên",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "ngoc-linh",
+   "ten": "Ngọc Linh",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "quynh-anh",
+   "ten": "Quỳnh Anh",
+   "gioi": "nữ",
+   "vung": "Bắc",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "duc-tri",
+   "ten": "Đức Trí",
+   "gioi": "nam",
+   "vung": "Nam",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "my-duyen",
+   "ten": "Mỹ Duyên",
+   "gioi": "nữ",
+   "vung": "Nam",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  },
+  {
+   "ma": "thuc-doan",
+   "ten": "Thục Đoan",
+   "gioi": "nữ",
+   "vung": "Nam",
+   "kieu": "kể chuyện",
+   "goi_y": false,
+   "toc_do": 1.0
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "phien_ban": 1,
+  "id": "am-thuc-duong-pho",
+  "ten": "Ẩm Thực Đường Phố",
+  "nhom": "chu-de",
+  "mo_ta": "Vàng nghệ, đỏ ớt, xanh lá, chữ viết tay đậm như biển hiệu quán. Đậm vị, ồn ào vui.",
+  "hop_voi": [
+    "ăn vặt",
+    "ẩm thực",
+    "quán ăn",
+    "đồ ăn",
+    "review món"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFC93C",
+    "nen2": "#FFB100",
+    "chu": "#2B1300",
+    "chu_phu": "#5C3A1A",
+    "nhan": "#E63946",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFF3D1",
+    "chu_tren_phu": "#2B1300",
+    "khung": "#2B1300",
+    "nut": "#2A9D8F",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Sriracha-400.ttf",
+    "noi_dung": "Itim-400.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "soc-cheo"
+  },
+  "the": {
+    "bo_goc": 18,
+    "vien": 3,
+    "bong": "cung",
+    "nghieng": -2
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "lia",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "vien",
+    "vi_tri": "giua",
+    "chu_hoa": false,
+    "nen": "#2B1300",
+    "chu": "#FFFFFF",
+    "to": "#E63946",
+    "so_tu_moi_dong": 4
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 64,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Hào hứng, tả vị giác, nói như dân sành ăn",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Món này {gia} mà ngon xỉu.",
+      "Giòn rụm, cay xé, ai chịu nổi?"
+    ],
+    "ket_mau": "Lưu lại đi ăn cuối tuần!",
+    "tranh": []
+  }
+}

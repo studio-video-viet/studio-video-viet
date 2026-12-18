@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "kinh-mo",
+  "ten": "Kính Mờ",
+  "nhom": "cong-nghe",
+  "mo_ta": "Các thẻ kính mờ bóng trên nền gradient xanh tím mềm. Hiện đại, kiểu giao diện ứng dụng mới.",
+  "hop_voi": [
+    "ứng dụng",
+    "điện thoại",
+    "giao diện",
+    "phần mềm",
+    "AI",
+    "năng suất"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#1E1B4B",
+    "nen2": "#0E7490",
+    "chu": "#FFFFFF",
+    "chu_phu": "#CBD5E1",
+    "nhan": "#A5F3FC",
+    "chu_tren_nhan": "#0B1B2B",
+    "phu": "#2E2A6B",
+    "chu_tren_phu": "#FFFFFF",
+    "khung": "#7DD3FC",
+    "nut": "#FFFFFF",
+    "chu_tren_nut": "#1E1B4B"
+  },
+  "phong_chu": {
+    "tieu_de": "Lexend-700.ttf",
+    "noi_dung": "Lexend-400.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "chuyen-mau"
+  },
+  "the": {
+    "bo_goc": 40,
+    "vien": 1,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#0B1B2B",
+    "chu": "#FFFFFF",
+    "to": "#A5F3FC",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Mượt, gọn, như giới thiệu sản phẩm công nghệ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Ứng dụng này làm điện thoại bạn thông minh hơn.",
+      "{chu_de}: giao diện đẹp, dùng còn sướng hơn."
+    ],
+    "ket_mau": "Link tải ở mô tả.",
+    "tranh": []
+  }
+}

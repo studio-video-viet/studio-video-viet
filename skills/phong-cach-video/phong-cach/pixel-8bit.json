@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "pixel-8bit",
+  "ten": "Pixel 8-bit",
+  "nhom": "cong-nghe",
+  "mo_ta": "Chữ pixel, khung ô vuông, màu game cổ điển. Vui, tinh nghịch.",
+  "hop_voi": [
+    "game",
+    "mẹo",
+    "đố vui",
+    "trẻ",
+    "công cụ miễn phí",
+    "giải trí"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#1D2B53",
+    "nen2": "#29366F",
+    "chu": "#FFF1E8",
+    "chu_phu": "#C2C3C7",
+    "nhan": "#FFEC27",
+    "chu_tren_nhan": "#1D2B53",
+    "phu": "#29366F",
+    "chu_tren_phu": "#FFF1E8",
+    "khung": "#FF77A8",
+    "nut": "#00E436",
+    "chu_tren_nut": "#1D2B53"
+  },
+  "phong_chu": {
+    "tieu_de": "VT323-400.ttf",
+    "noi_dung": "VT323-400.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "luoi"
+  },
+  "the": {
+    "bo_goc": 0,
+    "vien": 4,
+    "bong": "cung",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "cat",
+    "nhip": "nhanh",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": true,
+    "nen": "#000000",
+    "chu": "#FFF1E8",
+    "to": "#FFEC27",
+    "so_tu_moi_dong": 4
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 64,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Như nhân vật game, vui và ngắn",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Màn 1: {chu_de}. Bắt đầu!",
+      "+100 điểm nếu bạn biết mẹo này."
+    ],
+    "ket_mau": "Màn tiếp theo ở video sau.",
+    "tranh": []
+  }
+}

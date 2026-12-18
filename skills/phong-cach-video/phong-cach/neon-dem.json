@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "neon-dem",
+  "ten": "Neon Đêm",
+  "nhom": "cong-nghe",
+  "mo_ta": "Nền tím đen, viền neon hồng và xanh lơ phát sáng. Hợp video công nghệ, game, nhịp nhanh.",
+  "hop_voi": [
+    "AI",
+    "công nghệ",
+    "game",
+    "ứng dụng",
+    "mẹo máy tính",
+    "điện thoại"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0B0820",
+    "nen2": "#1B0F3B",
+    "chu": "#F8F7FF",
+    "chu_phu": "#B9B3D9",
+    "nhan": "#22D3EE",
+    "chu_tren_nhan": "#04121A",
+    "phu": "#160F33",
+    "chu_tren_phu": "#F8F7FF",
+    "khung": "#FF3EA5",
+    "nut": "#FF3EA5",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "ChakraPetch-700.ttf",
+    "noi_dung": "ChakraPetch-500.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "luoi"
+  },
+  "the": {
+    "bo_goc": 18,
+    "vien": 2,
+    "bong": "phat-sang",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "nhap-nhay",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "karaoke",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#000000",
+    "chu": "#FFFFFF",
+    "to": "#22D3EE",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Năng lượng, nhanh, hơi 'ngầu'",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Công cụ này đáng lẽ phải trả phí.",
+      "Dừng lại 5 giây, xem {chu_de} làm gì."
+    ],
+    "ket_mau": "Theo dõi để không lỡ công cụ tiếp theo.",
+    "tranh": [
+      "câu dài trên 15 chữ"
+    ]
+  }
+}

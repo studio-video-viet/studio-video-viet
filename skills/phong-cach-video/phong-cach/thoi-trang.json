@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "thoi-trang",
+  "ten": "Thời Trang",
+  "nhom": "sang-trong",
+  "mo_ta": "Đen trắng tương phản, chữ in hoa giãn rộng, đường kẻ mảnh. Như lookbook.",
+  "hop_voi": [
+    "thời trang",
+    "quần áo",
+    "phối đồ",
+    "giày",
+    "túi xách",
+    "phụ kiện"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FAFAFA",
+    "nen2": "#EDEDED",
+    "chu": "#0A0A0A",
+    "chu_phu": "#525252",
+    "nhan": "#0A0A0A",
+    "chu_tren_nhan": "#FAFAFA",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#0A0A0A",
+    "khung": "#0A0A0A",
+    "nut": "#0A0A0A",
+    "chu_tren_nut": "#FAFAFA"
+  },
+  "phong_chu": {
+    "tieu_de": "Montserrat-900.ttf",
+    "noi_dung": "Montserrat-500.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tron"
+  },
+  "the": {
+    "bo_goc": 0,
+    "vien": 1,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "cat",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": true,
+    "nen": "#FFFFFF",
+    "chu": "#0A0A0A",
+    "to": "#B91C1C",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 64,
+    "mau": "khung-anh"
+  },
+  "noi_dung": {
+    "giong_van": "Tự tin, gọn, nói như stylist",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "1 chiếc {san_pham}, 3 cách phối.",
+      "Mặc gì đi làm tuần này?"
+    ],
+    "ket_mau": "Bạn chọn set nào? 1, 2 hay 3?",
+    "tranh": []
+  }
+}

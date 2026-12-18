@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "tho-moc",
+  "ten": "Thô Mộc (Brutalist)",
+  "nhom": "nang-luong",
+  "mo_ta": "Khối màu phẳng, viền đen dày, bóng lệch cứng. Táo bạo, trẻ, nổi bật trên bảng tin.",
+  "hop_voi": [
+    "công cụ",
+    "mẹo",
+    "so sánh",
+    "danh sách",
+    "trẻ",
+    "sáng tạo"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#F4F1E8",
+    "nen2": "#EAE5D6",
+    "chu": "#111111",
+    "chu_phu": "#3F3F46",
+    "nhan": "#FF5C39",
+    "chu_tren_nhan": "#111111",
+    "phu": "#B8F2E6",
+    "chu_tren_phu": "#111111",
+    "khung": "#111111",
+    "nut": "#FFD23F",
+    "chu_tren_nut": "#111111"
+  },
+  "phong_chu": {
+    "tieu_de": "Kanit-800.ttf",
+    "noi_dung": "BeVietnamPro-500.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tron"
+  },
+  "the": {
+    "bo_goc": 0,
+    "vien": 5,
+    "bong": "cung",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "cat",
+    "nhip": "nhanh",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": true,
+    "nen": "#111111",
+    "chu": "#FFFFFF",
+    "to": "#FFD23F",
+    "so_tu_moi_dong": 4
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 56,
+    "mau": "danh-sach"
+  },
+  "noi_dung": {
+    "giong_van": "Thẳng, mạnh, hơi ngạo",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Ngừng làm {viec} kiểu này đi.",
+      "5 thứ mình ước biết sớm hơn về {chu_de}."
+    ],
+    "ket_mau": "Đủ rồi. Đi làm thử đi.",
+    "tranh": []
+  }
+}

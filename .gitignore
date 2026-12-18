@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.bak*
+.env
+.env.*
+cau-hinh/*.yaml
+!cau-hinh/*.example.yaml
+**/du-an/*/anh/
+**/du-an/*/giong/
+**/du-an/*/*.mp4
+**/du-an/*/*.wav
+**/du-an/*/*.jpg
+**/du-an/*/kich-ban.json.bak
+nhac-nen/
+khung_*.jpg

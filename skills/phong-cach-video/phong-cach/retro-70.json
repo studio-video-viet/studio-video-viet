@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "retro-70",
+  "ten": "Retro 70",
+  "nhom": "hoai-co",
+  "mo_ta": "Cam cháy, nâu, vàng mù tạt, sọc cầu vồng cong. Ấm và hoài niệm.",
+  "hop_voi": [
+    "hoài niệm",
+    "âm nhạc",
+    "đồ cũ",
+    "cà phê",
+    "decor",
+    "đồ vintage"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#F4E4C1",
+    "nen2": "#EED3A0",
+    "chu": "#3E2A14",
+    "chu_phu": "#6B4E2E",
+    "nhan": "#D35400",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFF4DC",
+    "chu_tren_phu": "#3E2A14",
+    "khung": "#B5651D",
+    "nut": "#E1A100",
+    "chu_tren_nut": "#3E2A14"
+  },
+  "phong_chu": {
+    "tieu_de": "PaytoneOne-400.ttf",
+    "noi_dung": "Nunito-800.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "cau-vong"
+  },
+  "the": {
+    "bo_goc": 30,
+    "vien": 3,
+    "bong": "cung",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "lia",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#3E2A14",
+    "chu": "#F4E4C1",
+    "to": "#E1A100",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Thong thả, hài hước kiểu cũ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Hồi xưa làm gì có {chu_de}.",
+      "Món này đẹp kiểu ông bà mình hay dùng."
+    ],
+    "ket_mau": "Nhớ không? Kể mình nghe đi.",
+    "tranh": []
+  }
+}

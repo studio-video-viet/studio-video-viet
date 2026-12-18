@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "mau-nuoc",
+  "ten": "Màu Nước",
+  "nhom": "doi-song",
+  "mo_ta": "Mảng màu nước loang nhạt, chữ viết tay mềm, nhiều khoảng thở. Nhẹ nhàng, thư giãn.",
+  "hop_voi": [
+    "thư giãn",
+    "làm đẹp",
+    "cây cảnh",
+    "trà",
+    "sách",
+    "tinh dầu"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FBFAF7",
+    "nen2": "#EEF4F8",
+    "chu": "#2E3A46",
+    "chu_phu": "#5F6F7E",
+    "nhan": "#5E80A8",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#2E3A46",
+    "khung": "#C9D8E6",
+    "nut": "#C27070",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "DancingScript-700.ttf",
+    "noi_dung": "Quicksand-700.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "mau-nuoc"
+  },
+  "the": {
+    "bo_goc": 30,
+    "vien": 0,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "hien-dan",
+    "chuyen_canh": "mo-dan",
+    "nhip": "cham",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#FFFFFF",
+    "chu": "#2E3A46",
+    "to": "#5E80A8",
+    "so_tu_moi_dong": 6
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 88,
+    "mau": "khung-anh"
+  },
+  "noi_dung": {
+    "giong_van": "Chậm, êm, như thủ thỉ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Một góc nhỏ dễ chịu với {san_pham}.",
+      "Chậm lại một chút nhé."
+    ],
+    "ket_mau": "Chúc bạn một ngày nhẹ nhàng.",
+    "tranh": [
+      "giục mua gấp"
+    ]
+  }
+}

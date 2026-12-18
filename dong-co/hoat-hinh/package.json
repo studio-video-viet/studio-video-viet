@@ -1,0 +1,7 @@
+{
+  "name": "xuong-hoat-hinh",
+  "private": true,
+  "type": "module",
+  "description": "Xưởng hoạt hình bằng code (video dọc 9:16)",
+  "dependencies": { "playwright": "^1.49.0" }
+}

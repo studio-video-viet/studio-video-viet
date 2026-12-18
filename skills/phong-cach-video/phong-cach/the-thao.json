@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "the-thao",
+  "ten": "Thể Thao",
+  "nhom": "nang-luong",
+  "mo_ta": "Chữ nghiêng hẹp, sọc chéo tốc độ, đen và xanh chuối. Mạnh mẽ, dồn dập.",
+  "hop_voi": [
+    "thể thao",
+    "tập luyện",
+    "sức khoẻ",
+    "giày",
+    "đồ tập",
+    "thử thách"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0A0A0A",
+    "nen2": "#18181B",
+    "chu": "#FFFFFF",
+    "chu_phu": "#A1A1AA",
+    "nhan": "#C6F432",
+    "chu_tren_nhan": "#0A0A0A",
+    "phu": "#1F1F23",
+    "chu_tren_phu": "#FFFFFF",
+    "khung": "#C6F432",
+    "nut": "#C6F432",
+    "chu_tren_nut": "#0A0A0A"
+  },
+  "phong_chu": {
+    "tieu_de": "SairaCondensed-800.ttf",
+    "noi_dung": "BarlowCondensed-800.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "soc-cheo"
+  },
+  "the": {
+    "bo_goc": 6,
+    "vien": 0,
+    "bong": "khong",
+    "nghieng": -6
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "lia",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "noi-tu",
+    "vi_tri": "duoi",
+    "chu_hoa": true,
+    "nen": "#000000",
+    "chu": "#FFFFFF",
+    "to": "#C6F432",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 56,
+    "mau": "tieu-de-to"
+  },
+  "noi_dung": {
+    "giong_van": "Dứt khoát, như huấn luyện viên",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "30 ngày với {chu_de}. Kết quả đây.",
+      "Không có lý do. Chỉ có kết quả."
+    ],
+    "ket_mau": "Lưu lại và bắt đầu ngay hôm nay.",
+    "tranh": []
+  }
+}

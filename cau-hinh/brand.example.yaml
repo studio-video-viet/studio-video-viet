@@ -1,0 +1,10 @@
+# Chép thành cau-hinh/brand.yaml rồi sửa. File brand.yaml thật không được đưa lên git.
+ten_kenh: "Tên kênh của bạn"
+tai_khoan: "@tenkenh"
+khau_hieu: "Câu khẩu hiệu ngắn"
+mau_chu_dao: "#0d2a6b"
+hashtag_co_dinh: ["#tenkenh"]
+xung_ho: "mình/bạn"
+giong: "hai-dang"
+toc_do_giong: 1.1
+nhac_nen: "nhac-nen/nhac-cua-ban.mp3"   # nhạc bạn có quyền dùng

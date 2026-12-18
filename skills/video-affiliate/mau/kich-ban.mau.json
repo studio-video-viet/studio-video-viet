@@ -1,0 +1,35 @@
+{
+  "ten": "binh-giu-nhiet-mau",
+  "tieu_de": "Giữ đá được bao lâu?",
+  "link": "https://s.shopee.vn/MA_LINK_CUA_BAN",
+  "bia": {
+    "anh": "anh-1.jpg",
+    "tieu_de": "Giữ đá 24 tiếng thật không?",
+    "nhan": "REVIEW THẬT",
+    "chen_dau_video": true
+  },
+  "canh": [
+    { "media": "anh-1.jpg", "giay": 3, "chu": "Giữ đá 24 tiếng thật không?", "loi": "Shop ghi giữ đá hai mươi bốn tiếng, mình thử luôn cho biết." },
+    { "media": "clip-1.mp4", "bat_dau": 1, "giay": 4, "chu": "Bỏ đá lúc 8 giờ sáng", "loi": "Tám giờ sáng mình bỏ đá vào, đóng nắp lại.", "giu_tieng": false },
+    { "media": "anh-2.jpg", "giay": 3.5, "chu": "8 giờ tối vẫn còn đá", "loi": "Tám giờ tối mở ra vẫn còn đá, nước lạnh buốt." },
+    { "media": "anh-3.jpg", "giay": 3, "chu": "Nắp kín, không rỉ", "loi": "Lật ngược bình cũng không rỉ nước, bỏ balo yên tâm." }
+  ],
+  "ket": {
+    "anh": "anh-1.jpg",
+    "chu": "Giá lúc mình xem: tầm 150k",
+    "giay": 3,
+    "loi": "Giá lúc mình xem tầm một trăm năm mươi nghìn, link mình để ở bình luận ghim nha."
+  },
+  "dang_bai": {
+    "hashtag": ["#binhgiunhiet", "#reviewthat", "#shopee"],
+    "youtube": {
+      "tieu_de": "Bình giữ nhiệt giữ đá 24 tiếng: mình thử thật",
+      "mo_ta": "Thử bình giữ nhiệt từ 8 giờ sáng tới 8 giờ tối.\nLink sản phẩm: [LINK]\nMình có nhận hoa hồng nhỏ nếu bạn mua qua link.",
+      "binh_luan_ghim": "Link bình mình dùng: [LINK] (giá lúc mình xem tầm 150k, có thể đổi theo khuyến mãi)"
+    },
+    "facebook": {
+      "noi_dung": "Shop ghi giữ đá 24 tiếng, mình thử thật từ sáng tới tối 👀\nLink ở bình luận ghim nha.",
+      "binh_luan_ghim": "Link đây nè: [LINK]\nMình có nhận hoa hồng nhỏ nếu bạn mua qua link."
+    }
+  }
+}

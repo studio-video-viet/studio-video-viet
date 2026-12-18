@@ -1,0 +1,29 @@
+{
+  "tieu_de": "12.12 săn sale đừng dính 3 bẫy này",
+  "phong_cach": "tu-dong",
+  "giong": "5a",
+  "phu_de": true,
+  "canh": [
+    { "loai": "mo-dau", "chu": "12.12 săn sale coi chừng 3 cái bẫy này!", "nhan_tu": [5, 6, 7, 8], "bieu_tuong": "gio-hang",
+      "loi": "Mười hai mười hai sắp tới rồi, săn sale coi chừng dính ba cái bẫy này nè." },
+    { "loai": "meo", "nhan": "BẪY 1", "chu": "Giá gạch: nâng giá gốc lên rồi ghi giảm 50%", "nhan_tu": [0, 1], "bieu_tuong": "canh-bao",
+      "loi": "Bẫy một là giá gạch. Có shop nâng giá gốc lên rồi ghi giảm năm mươi phần trăm, tính ra chẳng rẻ hơn ngày thường." },
+    { "loai": "meo", "nhan": "CÁCH NÉ", "chu": "Bỏ vào giỏ từ bây giờ, để ý giá vài ngày", "nhan_tu": [5, 6, 7], "bieu_tuong": "kinh-lup",
+      "loi": "Cách né: bỏ món định mua vào giỏ từ bây giờ, để ý giá vài ngày. Tới hôm sale mà giá không thấp hơn thì khỏi vội." },
+    { "loai": "so-sanh", "chu": "Bẫy 2: mua thêm cho đủ đơn dùng mã",
+      "trai": { "nhan": "Đừng", "chu": "Gom thêm đồ không cần cho đủ đơn", "khi": "đừng" },
+      "phai": { "nhan": "Nên", "chu": "Tính tiền thật phải trả rồi mới chốt", "khi": "tính" },
+      "loi": "Bẫy hai là mua thêm đồ không cần chỉ để đủ đơn dùng mã. Đừng gom bừa, tính số tiền thật phải trả rồi mới chốt." },
+    { "loai": "meo", "nhan": "BẪY 3", "chu": "Đồng hồ đếm ngược làm mình mua vội", "nhan_tu": [0, 1, 2], "bieu_tuong": "dong-ho",
+      "loi": "Bẫy ba là đồng hồ đếm ngược với chữ sắp hết hàng, làm mình bấm mua vội. Đọc đánh giá có ảnh thật rồi hẵng mua." },
+    { "loai": "danh-sach", "chu": "Nhớ 3 điều nè",
+      "y": [
+        { "chu": "Để ý giá trước vài ngày", "bieu_tuong": "kinh-lup", "khi": "để ý" },
+        { "chu": "Tính tiền thật phải trả", "bieu_tuong": "tui-tien", "khi": "tính" },
+        { "chu": "Đọc đánh giá có ảnh thật", "bieu_tuong": "sao", "khi": "đọc" }
+      ],
+      "loi": "Nhớ nè: để ý giá trước, tính tiền thật phải trả, đọc đánh giá có ảnh thật." },
+    { "loai": "ket", "chu": "Lưu lại trước 12.12 nha!", "tu_the": "vay",
+      "loi": "Lưu video lại trước ngày sale, và theo dõi kênh để săn deal không bị hớ nha." }
+  ]
+}

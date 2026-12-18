@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "truyen-tranh-pop",
+  "ten": "Truyện Tranh Pop",
+  "nhom": "nang-luong",
+  "mo_ta": "Viền đen dày, bóng cứng, màu cơ bản tươi, bong bóng thoại. Không dùng chấm lưới.",
+  "hop_voi": [
+    "sự thật bất ngờ",
+    "bất ngờ",
+    "deal sốc",
+    "so sánh",
+    "hài",
+    "đố vui"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFE14D",
+    "nen2": "#FFD000",
+    "chu": "#111111",
+    "chu_phu": "#333333",
+    "nhan": "#E63946",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#111111",
+    "khung": "#111111",
+    "nut": "#1D4ED8",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Bangers-400.ttf",
+    "noi_dung": "Itim-400.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tia"
+  },
+  "the": {
+    "bo_goc": 10,
+    "vien": 5,
+    "bong": "cung",
+    "nghieng": -2
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "lia",
+    "nhip": "nhanh",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "vien",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#111111",
+    "chu": "#FFFFFF",
+    "to": "#FFE14D",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 60,
+    "mau": "bong-thoai"
+  },
+  "noi_dung": {
+    "giong_van": "Kịch tính, hài hước, như lời thoại truyện",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "KHOAN ĐÃ! {chu_de} làm được cả việc này?",
+      "Bạn sẽ không tin đâu..."
+    ],
+    "ket_mau": "Tập sau còn bất ngờ hơn!",
+    "tranh": [
+      "chấm lưới halftone"
+    ]
+  }
+}

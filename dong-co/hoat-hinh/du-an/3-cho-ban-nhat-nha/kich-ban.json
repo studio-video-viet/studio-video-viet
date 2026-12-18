@@ -1,0 +1,31 @@
+{
+  "tieu_de": "3 chỗ bẩn nhất nhà mà ít ai biết",
+  "phong_cach": "tu-dong",
+  "giong": "5a",
+  "phu_de": true,
+  "canh": [
+    { "loai": "mo-dau", "chu": "3 chỗ bẩn nhất nhà mà ít ai biết lau!", "nhan_tu": [0, 1, 2, 3, 4], "bieu_tuong": "canh-bao",
+      "loi": "Nhà lau sạch bóng mà vẫn còn ba chỗ bẩn nhất ít ai biết. Xem nhà bạn có không nè." },
+    { "loai": "meo", "nhan": "SỐ 1", "chu": "Miếng rửa bát", "nhan_tu": [0, 1, 2], "bieu_tuong": "giot",
+      "loi": "Số một là miếng rửa bát. Nó ẩm cả ngày, dính đầy vụn thức ăn nên vi khuẩn sinh sôi rất nhanh." },
+    { "loai": "noi", "chu": "Rửa xong vắt khô, 1 đến 2 tuần thay miếng mới", "nhan_tu": [2, 3, 4, 5, 6, 7], "bieu_tuong": "lich", "tu_the": "gioi-thieu",
+      "loi": "Rửa xong nhớ vắt thật khô, và cứ khoảng một đến hai tuần thì thay miếng mới." },
+    { "loai": "meo", "nhan": "SỐ 2", "chu": "Điều khiển tivi và công tắc điện", "nhan_tu": [0, 1, 2], "bieu_tuong": "dien-thoai",
+      "loi": "Số hai là điều khiển tivi với công tắc điện. Cả nhà cầm vào mỗi ngày mà hầu như chẳng ai lau." },
+    { "loai": "meo", "nhan": "SỐ 3", "chu": "Cái thớt, nhất là thớt gỗ", "nhan_tu": [0, 1], "bieu_tuong": "noi",
+      "loi": "Số ba là cái thớt, nhất là thớt gỗ nhiều vết dao, thức ăn bám vào khó rửa sạch." },
+    { "loai": "so-sanh", "chu": "Dùng thớt sao cho sạch",
+      "trai": { "nhan": "Đừng", "chu": "Dùng chung một thớt cho đồ sống và đồ chín", "khi": "dùng chung" },
+      "phai": { "nhan": "Nên", "chu": "Tách riêng, rửa nước nóng, phơi thật khô", "khi": "tách riêng" },
+      "loi": "Đừng dùng chung một thớt cho đồ sống và đồ chín. Tách riêng ra, rửa bằng nước nóng rồi phơi thật khô." },
+    { "loai": "danh-sach", "chu": "Tóm lại nè",
+      "y": [
+        { "chu": "Miếng rửa bát: vắt khô, thay định kỳ", "bieu_tuong": "giot", "khi": "miếng" },
+        { "chu": "Lau điều khiển, công tắc bằng khăn cồn", "bieu_tuong": "dien-thoai", "khi": "lau" },
+        { "chu": "Thớt đồ sống, đồ chín để riêng", "bieu_tuong": "noi", "khi": "thớt" }
+      ],
+      "loi": "Tóm lại: miếng rửa bát vắt khô và thay định kỳ, lau điều khiển với công tắc bằng khăn cồn, thớt sống chín để riêng." },
+    { "loai": "ket", "chu": "Lưu lại, cuối tuần dọn nha!", "tu_the": "vay",
+      "loi": "Lưu video lại để cuối tuần dọn nhà, và theo dõi kênh để có thêm mẹo nha." }
+  ]
+}

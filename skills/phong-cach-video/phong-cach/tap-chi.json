@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "tap-chi",
+  "ten": "Tạp Chí",
+  "nhom": "toi-gian",
+  "mo_ta": "Chữ có chân lớn kiểu bìa tạp chí, nền kem, nhấn đỏ rượu. Sang, chậm rãi, có chiều sâu.",
+  "hop_voi": [
+    "câu chuyện",
+    "phân tích",
+    "sách",
+    "văn hoá",
+    "nhận định",
+    "review dài"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FBF7F0",
+    "nen2": "#F3ECDF",
+    "chu": "#1C1917",
+    "chu_phu": "#57534E",
+    "nhan": "#9F1239",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#1C1917",
+    "khung": "#D6CFC2",
+    "nut": "#9F1239",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "PlayfairDisplay-900.ttf",
+    "noi_dung": "Lora-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "giay"
+  },
+  "the": {
+    "bo_goc": 4,
+    "vien": 1,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "hien-dan",
+    "chuyen_canh": "mo-dan",
+    "nhip": "cham",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#FFFFFF",
+    "chu": "#1C1917",
+    "to": "#9F1239",
+    "so_tu_moi_dong": 6
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 88,
+    "mau": "tieu-de-to"
+  },
+  "noi_dung": {
+    "giong_van": "Kể chuyện, có nhịp, giọng biên tập viên",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Có một lý do khiến {chu_de} được nhắc nhiều đến vậy.",
+      "Chuyện ít người kể về {chu_de}."
+    ],
+    "ket_mau": "Bạn nghĩ sao? Viết ở phần bình luận.",
+    "tranh": [
+      "giật tít rẻ tiền"
+    ]
+  }
+}

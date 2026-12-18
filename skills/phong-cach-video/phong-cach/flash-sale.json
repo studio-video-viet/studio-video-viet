@@ -1,0 +1,79 @@
+{
+  "phien_ban": 1,
+  "id": "flash-sale",
+  "ten": "Flash Sale",
+  "nhom": "nang-luong",
+  "mo_ta": "Đỏ và vàng rực, chữ cao đậm, giá to. Dành cho khuyến mãi, giảm giá, săn deal.",
+  "hop_voi": [
+    "giảm giá",
+    "khuyến mãi",
+    "sale",
+    "deal",
+    "săn mã",
+    "giá sốc",
+    "11.11",
+    "12.12"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#D7141A",
+    "nen2": "#9F0F14",
+    "chu": "#FFFFFF",
+    "chu_phu": "#FFE4E6",
+    "nhan": "#FFD400",
+    "chu_tren_nhan": "#2A0002",
+    "phu": "#B91116",
+    "chu_tren_phu": "#FFFFFF",
+    "khung": "#FFD400",
+    "nut": "#FFD400",
+    "chu_tren_nut": "#2A0002"
+  },
+  "phong_chu": {
+    "tieu_de": "Anton-400.ttf",
+    "noi_dung": "BeVietnamPro-800.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tia"
+  },
+  "the": {
+    "bo_goc": 14,
+    "vien": 0,
+    "bong": "cung",
+    "nghieng": -3
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "nhap-nhay",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "noi-tu",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#2A0002",
+    "chu": "#FFFFFF",
+    "to": "#FFD400",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 56,
+    "mau": "gia-to"
+  },
+  "noi_dung": {
+    "giong_van": "Gấp, phấn khích, nhấn vào giá và thời hạn",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Giảm {phan_tram}% chỉ đến {thoi_han}!",
+      "Giá này chỉ có hôm nay."
+    ],
+    "ket_mau": "Bấm link ngay kẻo hết mã.",
+    "tranh": [
+      "hứa hẹn sai sự thật"
+    ]
+  }
+}

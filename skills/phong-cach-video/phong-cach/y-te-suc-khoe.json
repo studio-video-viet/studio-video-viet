@@ -1,0 +1,78 @@
+{
+  "phien_ban": 1,
+  "id": "y-te-suc-khoe",
+  "ten": "Sức Khoẻ",
+  "nhom": "chu-de",
+  "mo_ta": "Xanh mòng két, trắng, nhiều khoảng trống, biểu tượng tròn. Đáng tin, bình tĩnh.",
+  "hop_voi": [
+    "sức khoẻ",
+    "giấc ngủ",
+    "dinh dưỡng",
+    "thiết bị y tế",
+    "tập thở",
+    "vệ sinh"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#F2FBFA",
+    "nen2": "#E3F4F2",
+    "chu": "#0E2A2A",
+    "chu_phu": "#4A6363",
+    "nhan": "#0F9D8A",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#0E2A2A",
+    "khung": "#BEE5DF",
+    "nut": "#0F9D8A",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Lexend-700.ttf",
+    "noi_dung": "Nunito-600.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "tron"
+  },
+  "the": {
+    "bo_goc": 28,
+    "vien": 1,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "hien-dan",
+    "chuyen_canh": "mo-dan",
+    "nhip": "cham",
+    "zoom_anh": false,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#0E2A2A",
+    "chu": "#FFFFFF",
+    "to": "#8FDCCF",
+    "so_tu_moi_dong": 6
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 80,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Bình tĩnh, có căn cứ, khuyên hỏi chuyên gia",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Một thói quen nhỏ cho {chu_de}.",
+      "Điều nên biết về {chu_de}."
+    ],
+    "ket_mau": "Thông tin tham khảo, hỏi bác sĩ khi cần.",
+    "tranh": [
+      "chẩn đoán",
+      "hứa chữa khỏi"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "phien_ban": 1,
+  "id": "but-sap",
+  "ten": "Bút Sáp",
+  "nhom": "doi-song",
+  "mo_ta": "Nét vẽ tay sáp màu, nền giấy, màu tươi như tranh trẻ con. Mềm và vui.",
+  "hop_voi": [
+    "mẹ và bé",
+    "trẻ em",
+    "đồ chơi",
+    "học tập",
+    "gia đình"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFFDF6",
+    "nen2": "#FFF6DF",
+    "chu": "#2F2A26",
+    "chu_phu": "#6B625A",
+    "nhan": "#F25F5C",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#2F2A26",
+    "khung": "#2F2A26",
+    "nut": "#247BA0",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Mali-700.ttf",
+    "noi_dung": "Mali-700.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "giay"
+  },
+  "the": {
+    "bo_goc": 24,
+    "vien": 3,
+    "bong": "khong",
+    "nghieng": -1
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#2F2A26",
+    "chu": "#FFFFFF",
+    "to": "#FFE066",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Dịu dàng, dễ hiểu, như kể cho con",
+    "nhip_cau": "vua",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Mẹ nào cũng nên biết {chu_de}.",
+      "Con mình mê món này lắm."
+    ],
+    "ket_mau": "Mẹ lưu lại để dùng dần nhé.",
+    "tranh": [
+      "nói quá công dụng"
+    ]
+  }
+}

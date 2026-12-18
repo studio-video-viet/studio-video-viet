@@ -1,0 +1,49 @@
+{
+  "phien_ban": 1,
+  "kenh": {
+    "da_co_kenh": false,
+    "ten": "",
+    "tai_khoan": "",
+    "chu_de": "",
+    "nguoi_xem": ""
+  },
+  "hinh": {
+    "phong_cach": "toi-gian-sang",
+    "mau": {
+      "nen": "#FFFFFF",
+      "chu": "#111111",
+      "nhan": "#2563EB",
+      "phu": "#F1F5F9",
+      "khung": "#EF4444"
+    },
+    "phong_chu": "",
+    "linh_vat": {
+      "co": false,
+      "ten": "",
+      "anh": "",
+      "anh_mieng_mo": "",
+      "mo_ta": ""
+    }
+  },
+  "giong": {
+    "kieu": "voice-skill",
+    "ten_giong": "",
+    "toc_do": 1.0
+  },
+  "video": {
+    "do_dai_giay": [45, 60],
+    "phu_de": true,
+    "nhac_nen": "",
+    "am_luong_nhac": 0.12,
+    "hieu_ung_am": true,
+    "am_luong_hieu_ung": 0.6
+  },
+  "lich_dang": "",
+  "dang_bai": "tu-tay",
+  "ghi_nho": {
+    "cau_mo_dau": "",
+    "cau_ket": "",
+    "hashtag_co_dinh": [],
+    "tu_tranh": []
+  }
+}

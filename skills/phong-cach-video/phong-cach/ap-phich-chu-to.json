@@ -1,0 +1,76 @@
+{
+  "phien_ban": 1,
+  "id": "ap-phich-chu-to",
+  "ten": "Áp Phích Chữ To",
+  "nhom": "nang-luong",
+  "mo_ta": "Chữ chiếm nửa màn hình, hai màu tương phản mạnh. Một ý mỗi cảnh, đọc trong một giây.",
+  "hop_voi": [
+    "hook",
+    "trích dẫn",
+    "sự thật",
+    "danh sách",
+    "tin nhanh"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFEE00",
+    "nen2": "#FFE100",
+    "chu": "#0A0A0A",
+    "chu_phu": "#262626",
+    "nhan": "#0A0A0A",
+    "chu_tren_nhan": "#FFEE00",
+    "phu": "#0A0A0A",
+    "chu_tren_phu": "#FFFFFF",
+    "khung": "#0A0A0A",
+    "nut": "#0A0A0A",
+    "chu_tren_nut": "#FFEE00"
+  },
+  "phong_chu": {
+    "tieu_de": "Anton-400.ttf",
+    "noi_dung": "Oswald-700.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "tron"
+  },
+  "the": {
+    "bo_goc": 0,
+    "vien": 0,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "cat",
+    "nhip": "nhanh",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "noi-tu",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#0A0A0A",
+    "chu": "#FFEE00",
+    "to": "#FFFFFF",
+    "so_tu_moi_dong": 2
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 48,
+    "mau": "tieu-de-to"
+  },
+  "noi_dung": {
+    "giong_van": "Một câu một ý, cực ngắn",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "{con_so} GIÂY.",
+      "ĐỪNG MUA {san_pham} TRƯỚC KHI XEM."
+    ],
+    "ket_mau": "XEM TIẾP Ở VIDEO SAU.",
+    "tranh": [
+      "câu trên 8 chữ"
+    ]
+  }
+}

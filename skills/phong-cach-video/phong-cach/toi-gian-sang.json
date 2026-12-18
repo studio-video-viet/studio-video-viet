@@ -1,0 +1,79 @@
+{
+  "phien_ban": 1,
+  "id": "toi-gian-sang",
+  "ten": "Tối Giản Sáng",
+  "nhom": "toi-gian",
+  "mo_ta": "Nền trắng, chữ đen, một màu nhấn xanh. Sạch, dễ đọc, hợp mọi chủ đề.",
+  "hop_voi": [
+    "hướng dẫn",
+    "công cụ",
+    "phần mềm",
+    "mẹo",
+    "so sánh",
+    "mặc định",
+    "đa năng"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFFFFF",
+    "nen2": "#F4F6FA",
+    "chu": "#111827",
+    "chu_phu": "#4B5563",
+    "nhan": "#2563EB",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#F1F5F9",
+    "chu_tren_phu": "#111827",
+    "khung": "#E2E8F0",
+    "nut": "#2563EB",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "BeVietnamPro-800.ttf",
+    "noi_dung": "BeVietnamPro-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "tron"
+  },
+  "the": {
+    "bo_goc": 32,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#111827",
+    "chu": "#FFFFFF",
+    "to": "#60A5FA",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Rõ ràng, thân thiện, đi thẳng vào việc",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Bạn đang làm {viec} kiểu thủ công? Thử cái này.",
+      "{chu_de}: 3 điều nên biết trước khi dùng."
+    ],
+    "ket_mau": "Lưu lại để lúc cần là có.",
+    "tranh": [
+      "nói quá",
+      "từ lóng nặng"
+    ]
+  }
+}

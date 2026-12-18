@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "thien-nhien",
+  "ten": "Thiên Nhiên",
+  "nhom": "doi-song",
+  "mo_ta": "Xanh rêu, be cát, hình lá mềm, chữ tròn. Sạch, lành, hợp sản phẩm hữu cơ.",
+  "hop_voi": [
+    "hữu cơ",
+    "cây cảnh",
+    "sức khoẻ",
+    "đồ ăn sạch",
+    "du lịch sinh thái",
+    "chăm sóc da"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#F3F1E7",
+    "nen2": "#E3E8D6",
+    "chu": "#22301F",
+    "chu_phu": "#566451",
+    "nhan": "#4E7A3D",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#22301F",
+    "khung": "#C9D3B4",
+    "nut": "#C2703D",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Quicksand-700.ttf",
+    "noi_dung": "Nunito-600.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "la"
+  },
+  "the": {
+    "bo_goc": 30,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "hien-dan",
+    "chuyen_canh": "mo-dan",
+    "nhip": "cham",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "toi-gian",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#FFFFFF",
+    "chu": "#22301F",
+    "to": "#4E7A3D",
+    "so_tu_moi_dong": 6
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 80,
+    "mau": "khung-anh"
+  },
+  "noi_dung": {
+    "giong_van": "Ôn hoà, tôn trọng, không phóng đại",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Thành phần đơn giản, dùng yên tâm.",
+      "Mang chút xanh vào nhà với {san_pham}."
+    ],
+    "ket_mau": "Sống xanh từ những điều nhỏ.",
+    "tranh": [
+      "hứa chữa bệnh"
+    ]
+  }
+}

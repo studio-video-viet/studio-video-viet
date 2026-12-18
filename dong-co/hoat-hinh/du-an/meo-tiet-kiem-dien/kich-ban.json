@@ -1,0 +1,29 @@
+{
+  "tieu_de": "3 mẹo giảm tiền điện mùa đông",
+  "phong_cach": "tu-dong",
+  "giong": "5a",
+  "phu_de": true,
+  "canh": [
+    { "loai": "mo-dau", "chu": "Tiền điện mùa đông tăng vọt?", "nhan_tu": [3, 4, 5], "bieu_tuong": "dien",
+      "loi": "Mùa đông mà hoá đơn tiền điện nhà mình cứ tăng vọt? Xem ba mẹo này nè." },
+    { "loai": "noi", "chu": "Thủ phạm số 1: bình nóng lạnh bật cả ngày", "nhan_tu": [2, 3, 4, 5, 6], "bieu_tuong": "nhiet-ke", "tu_the": "nghi",
+      "loi": "Thủ phạm số một thường là cái bình nóng lạnh để bật cả ngày." },
+    { "loai": "meo", "so": 1, "chu": "Bật trước khi tắm 20 phút, tắm xong tắt luôn", "nhan_tu": [3, 4, 5], "bieu_tuong": "giot",
+      "loi": "Mẹo một: chỉ bật bình trước khi tắm khoảng hai mươi phút, tắm xong thì tắt luôn." },
+    { "loai": "con-so", "so": 10, "so_chu": "10%", "don_vi": "tiền điện", "chu": "là phần đồ cắm chờ có thể ngốn mỗi tháng", "bieu_tuong": "o-cam", "tu_the": "ngac",
+      "loi": "Mẹo hai: rút phích đồ không dùng. Đồ cắm chờ có thể ngốn tới mười phần trăm tiền điện mỗi tháng." },
+    { "loai": "so-sanh", "chu": "Mẹo 3: máy sưởi, điều hoà",
+      "trai": { "nhan": "Đừng", "chu": "Để thật nóng, cửa mở hé", "khi": "đừng" },
+      "phai": { "nhan": "Nên", "chu": "Để 20 đến 22 độ, đóng kín cửa", "khi": "để khoảng" },
+      "loi": "Mẹo ba: máy sưởi hay điều hoà hai chiều thì đừng để nóng quá. Để khoảng hai mươi đến hai mươi hai độ, đóng kín cửa là đủ ấm." },
+    { "loai": "danh-sach", "chu": "Tóm lại nè",
+      "y": [
+        { "chu": "Bình nóng lạnh: dùng xong thì tắt", "bieu_tuong": "giot", "khi": "bình" },
+        { "chu": "Rút phích đồ đang cắm chờ", "bieu_tuong": "o-cam", "khi": "rút" },
+        { "chu": "Sưởi vừa đủ ấm, đóng cửa", "bieu_tuong": "nhiet-ke", "khi": "sưởi" }
+      ],
+      "loi": "Tóm lại: bình nóng lạnh dùng xong thì tắt, rút phích đồ cắm chờ, sưởi vừa đủ ấm thôi." },
+    { "loai": "ket", "chu": "Lưu lại để nhắc cả nhà nha!", "tu_the": "vay",
+      "loi": "Lưu video lại để nhắc cả nhà, và theo dõi kênh để có thêm mẹo nha." }
+  ]
+}

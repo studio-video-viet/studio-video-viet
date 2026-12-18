@@ -1,0 +1,4 @@
+Tất cả phông trong thư mục này dùng giấy phép SIL Open Font License 1.1 (dùng thương mại được, kể cả nhúng vào video).
+Nguồn: github.com/google/fonts (thư mục ofl/). Đã cắt bớt (subset) chỉ giữ chữ Latin + tiếng Việt để nhẹ.
+Be Vietnam Pro, Baloo 2, Bangers, Bungee, Chakra Petch, Lobster, Mali, Pangolin, Patrick Hand, Paytone One, Playfair Display, Sriracha, VT323.
+Toàn văn giấy phép: https://openfontlicense.org

@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "tai-chinh",
+  "ten": "Tài Chính",
+  "nhom": "chu-de",
+  "mo_ta": "Xanh hải quân, xanh lá tăng trưởng, biểu đồ tối giản, chữ số rõ. Nghiêm túc, đáng tin.",
+  "hop_voi": [
+    "tài chính",
+    "tiết kiệm",
+    "đầu tư",
+    "so sánh giá",
+    "tiền",
+    "ngân sách"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0B1F3A",
+    "nen2": "#102A4C",
+    "chu": "#F3F6FA",
+    "chu_phu": "#A9B8CC",
+    "nhan": "#22C55E",
+    "chu_tren_nhan": "#04210F",
+    "phu": "#13325A",
+    "chu_tren_phu": "#F3F6FA",
+    "khung": "#2E4A72",
+    "nut": "#22C55E",
+    "chu_tren_nut": "#04210F"
+  },
+  "phong_chu": {
+    "tieu_de": "Manrope-800.ttf",
+    "noi_dung": "Inter-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "luoi"
+  },
+  "the": {
+    "bo_goc": 16,
+    "vien": 1,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "cat",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#04101F",
+    "chu": "#FFFFFF",
+    "to": "#22C55E",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 64,
+    "mau": "o-so-lieu"
+  },
+  "noi_dung": {
+    "giong_van": "Thận trọng, con số rõ, không hứa lãi",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Tiết kiệm {so_tien} mỗi tháng nhờ {viec}.",
+      "So sánh thật: {a} hay {b} rẻ hơn?"
+    ],
+    "ket_mau": "Đây không phải lời khuyên đầu tư.",
+    "tranh": [
+      "hứa lợi nhuận"
+    ]
+  }
+}

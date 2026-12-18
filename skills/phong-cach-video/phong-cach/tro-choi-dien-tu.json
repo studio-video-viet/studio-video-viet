@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "tro-choi-dien-tu",
+  "ten": "Trò Chơi Điện Tử",
+  "nhom": "chu-de",
+  "mo_ta": "Nền tím đậm, chữ khối tròn kiểu máy chơi game, màu xanh lá và hồng.",
+  "hop_voi": [
+    "game",
+    "bảng xếp hạng",
+    "top",
+    "thử thách",
+    "esport",
+    "phụ kiện gaming"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#140A2E",
+    "nen2": "#26114F",
+    "chu": "#FFFFFF",
+    "chu_phu": "#C4B5FD",
+    "nhan": "#39FF88",
+    "chu_tren_nhan": "#0B1A10",
+    "phu": "#231148",
+    "chu_tren_phu": "#FFFFFF",
+    "khung": "#FF4FD8",
+    "nut": "#FF4FD8",
+    "chu_tren_nut": "#140A2E"
+  },
+  "phong_chu": {
+    "tieu_de": "Bungee-400.ttf",
+    "noi_dung": "ChakraPetch-500.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "luoi"
+  },
+  "the": {
+    "bo_goc": 14,
+    "vien": 3,
+    "bong": "phat-sang",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "nhap-nhay",
+    "nhip": "nhanh",
+    "zoom_anh": true,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "noi-tu",
+    "vi_tri": "giua",
+    "chu_hoa": true,
+    "nen": "#000000",
+    "chu": "#FFFFFF",
+    "to": "#39FF88",
+    "so_tu_moi_dong": 3
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 64,
+    "mau": "xep-hang"
+  },
+  "noi_dung": {
+    "giong_van": "Hào hứng, nói như streamer",
+    "nhip_cau": "ngan",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Top {con_so} {chu_de} đáng chơi nhất.",
+      "Ai chưa thử là phí."
+    ],
+    "ket_mau": "Bình luận game bạn muốn xem tiếp!",
+    "tranh": []
+  }
+}

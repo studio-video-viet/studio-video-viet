@@ -1,0 +1,76 @@
+{
+  "phien_ban": 1,
+  "id": "me-va-be",
+  "ten": "Mẹ Và Bé",
+  "nhom": "doi-song",
+  "mo_ta": "Hồng phấn, xanh trời nhạt, chữ tròn mềm, hình mây. An toàn, dịu dàng.",
+  "hop_voi": [
+    "mẹ và bé",
+    "sơ sinh",
+    "đồ trẻ em",
+    "bỉm sữa",
+    "đồ chơi an toàn"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFF5F7",
+    "nen2": "#EAF4FF",
+    "chu": "#3E3452",
+    "chu_phu": "#6F6585",
+    "nhan": "#F78FB3",
+    "chu_tren_nhan": "#3E3452",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#3E3452",
+    "khung": "#FAD1E0",
+    "nut": "#7CC6FE",
+    "chu_tren_nut": "#1E2A44"
+  },
+  "phong_chu": {
+    "tieu_de": "Baloo2-800.ttf",
+    "noi_dung": "Mali-700.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "may"
+  },
+  "the": {
+    "bo_goc": 40,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "nay",
+    "chuyen_canh": "mo-dan",
+    "nhip": "cham",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#3E3452",
+    "chu": "#FFFFFF",
+    "to": "#FAD1E0",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 80,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Ân cần, như mẹ bỉm chia sẻ",
+    "nhip_cau": "vua",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Mẹ bỉm ơi, món này đỡ cực lắm.",
+      "Con ngủ ngon hơn nhờ {san_pham}."
+    ],
+    "ket_mau": "Mẹ nào cần thì lưu lại nhé.",
+    "tranh": [
+      "nói chữa bệnh cho bé"
+    ]
+  }
+}

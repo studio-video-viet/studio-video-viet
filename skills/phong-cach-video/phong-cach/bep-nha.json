@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "bep-nha",
+  "ten": "Góc Bếp",
+  "nhom": "doi-song",
+  "mo_ta": "Kẻ ô khăn bàn, đỏ cà chua và xanh lá húng, chữ uốn lượn. Cho công thức, món ăn, đồ bếp.",
+  "hop_voi": [
+    "nấu ăn",
+    "công thức",
+    "đồ bếp",
+    "nồi chiên",
+    "ẩm thực",
+    "ăn vặt"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFF8F0",
+    "nen2": "#FDE9D9",
+    "chu": "#3A2418",
+    "chu_phu": "#6E5446",
+    "nhan": "#D62828",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#3A2418",
+    "khung": "#F4B8A6",
+    "nut": "#2A9D8F",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Lobster-400.ttf",
+    "noi_dung": "Nunito-600.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "ca-ro"
+  },
+  "the": {
+    "bo_goc": 26,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#3A2418",
+    "chu": "#FFFFFF",
+    "to": "#FFB4A2",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "cong-thuc"
+  },
+  "noi_dung": {
+    "giong_van": "Vui vẻ, như vào bếp cùng bạn",
+    "nhip_cau": "vua",
+    "emoji": true,
+    "mo_dau_mau": [
+      "{con_so} phút có ngay {mon_an}.",
+      "Ai lười nấu thì xem cái này."
+    ],
+    "ket_mau": "Lưu công thức lại nha.",
+    "tranh": []
+  }
+}

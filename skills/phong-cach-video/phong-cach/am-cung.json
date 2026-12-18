@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "am-cung",
+  "ten": "Ấm Cúng",
+  "nhom": "doi-song",
+  "mo_ta": "Màu kem, cam đất, xanh lá dịu, thẻ bo tròn và bóng mềm. Như góc nhà buổi chiều.",
+  "hop_voi": [
+    "gia dụng",
+    "nhà cửa",
+    "mẹo nhà",
+    "bếp",
+    "dọn dẹp",
+    "đời sống"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#FFF7EC",
+    "nen2": "#FDEBD3",
+    "chu": "#3D2B1F",
+    "chu_phu": "#7A6253",
+    "nhan": "#D0652A",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#3D2B1F",
+    "khung": "#F2D7B6",
+    "nut": "#4F9D69",
+    "chu_tren_nut": "#FFFFFF"
+  },
+  "phong_chu": {
+    "tieu_de": "Nunito-800.ttf",
+    "noi_dung": "Nunito-600.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "giay"
+  },
+  "the": {
+    "bo_goc": 34,
+    "vien": 0,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#3D2B1F",
+    "chu": "#FFFFFF",
+    "to": "#FFC79A",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "the-giua"
+  },
+  "noi_dung": {
+    "giong_van": "Gần gũi, như người nhà mách mẹo",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Mình dùng {san_pham} được {thoi_gian} rồi, kể thật nhé.",
+      "Mẹo nhỏ này giúp {viec} nhanh gấp đôi."
+    ],
+    "ket_mau": "Thấy hữu ích thì lưu lại nha.",
+    "tranh": [
+      "giọng bán hàng gắt"
+    ]
+  }
+}

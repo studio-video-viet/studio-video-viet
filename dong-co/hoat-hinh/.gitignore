@@ -1,0 +1,5 @@
+node_modules/
+du-an/*/xuat/
+du-an/*/xem-truoc/*_*.jpg
+du-an/*/su-kien.json
+du-an/*/giong/*.wav

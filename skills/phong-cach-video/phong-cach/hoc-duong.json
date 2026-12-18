@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "hoc-duong",
+  "ten": "Học Đường",
+  "nhom": "chu-de",
+  "mo_ta": "Xanh dương và vàng, chữ dễ đọc (Lexend), biểu tượng đơn giản. Cho video giáo dục, hướng dẫn.",
+  "hop_voi": [
+    "giáo dục",
+    "học tiếng Anh",
+    "kỹ năng",
+    "hướng dẫn",
+    "sinh viên",
+    "AI học tập"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#EAF2FF",
+    "nen2": "#FFFFFF",
+    "chu": "#10213F",
+    "chu_phu": "#41526E",
+    "nhan": "#1E5EFF",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#10213F",
+    "khung": "#BFD3FF",
+    "nut": "#FFC531",
+    "chu_tren_nut": "#10213F"
+  },
+  "phong_chu": {
+    "tieu_de": "Lexend-700.ttf",
+    "noi_dung": "Lexend-400.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "dong-ke"
+  },
+  "the": {
+    "bo_goc": 24,
+    "vien": 2,
+    "bong": "mem",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-len",
+    "chuyen_canh": "xoa",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "karaoke",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#10213F",
+    "chu": "#FFFFFF",
+    "to": "#FFC531",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 72,
+    "mau": "danh-sach"
+  },
+  "noi_dung": {
+    "giong_van": "Kiên nhẫn, từng bước, khen người học",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Học {chu_de} dễ hơn bạn nghĩ.",
+      "3 bước để {viec} ngay hôm nay."
+    ],
+    "ket_mau": "Làm thử rồi kể mình nghe kết quả nhé.",
+    "tranh": []
+  }
+}

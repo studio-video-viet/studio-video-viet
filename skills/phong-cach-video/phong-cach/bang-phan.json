@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "bang-phan",
+  "ten": "Bảng Phấn",
+  "nhom": "hoai-co",
+  "mo_ta": "Nền bảng xanh đen, chữ phấn trắng, gạch chân phấn vàng. Như giờ học trên lớp.",
+  "hop_voi": [
+    "giáo dục",
+    "kiến thức",
+    "giải thích",
+    "học tập",
+    "toán",
+    "mẹo học"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#1F3A33",
+    "nen2": "#18302A",
+    "chu": "#F4F4EF",
+    "chu_phu": "#C8D3CE",
+    "nhan": "#F9D56E",
+    "chu_tren_nhan": "#1F3A33",
+    "phu": "#24443C",
+    "chu_tren_phu": "#F4F4EF",
+    "khung": "#E8E8E0",
+    "nut": "#F9D56E",
+    "chu_tren_nut": "#1F3A33"
+  },
+  "phong_chu": {
+    "tieu_de": "PatrickHand-400.ttf",
+    "noi_dung": "Itim-400.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "bang"
+  },
+  "the": {
+    "bo_goc": 8,
+    "vien": 3,
+    "bong": "khong",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "ve-net",
+    "chuyen_canh": "xoa",
+    "nhip": "vua",
+    "zoom_anh": false,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "vien",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#1F3A33",
+    "chu": "#F4F4EF",
+    "to": "#F9D56E",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 72,
+    "mau": "danh-sach"
+  },
+  "noi_dung": {
+    "giong_van": "Như thầy cô giảng, rõ ràng, có ví dụ",
+    "nhip_cau": "vua",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Bài học 1 phút: {chu_de}.",
+      "Hiểu {chu_de} trong 3 bước."
+    ],
+    "ket_mau": "Ghi nhớ chưa? Kiểm tra ở video sau.",
+    "tranh": []
+  }
+}

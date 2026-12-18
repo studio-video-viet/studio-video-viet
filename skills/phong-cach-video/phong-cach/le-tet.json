@@ -1,0 +1,75 @@
+{
+  "phien_ban": 1,
+  "id": "le-tet",
+  "ten": "Lễ Tết Đỏ Vàng",
+  "nhom": "hoai-co",
+  "mo_ta": "Đỏ son, vàng kim, hoạ tiết mây, chữ có chân trang trọng. Mùa Tết và các dịp lễ lớn.",
+  "hop_voi": [
+    "Tết",
+    "lễ hội",
+    "quà Tết",
+    "mùa sale cuối năm",
+    "trung thu",
+    "may mắn"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#8E0E12",
+    "nen2": "#B3151B",
+    "chu": "#FFF4D6",
+    "chu_phu": "#F6D9A0",
+    "nhan": "#F2C14E",
+    "chu_tren_nhan": "#5A0507",
+    "phu": "#A01217",
+    "chu_tren_phu": "#FFF4D6",
+    "khung": "#F2C14E",
+    "nut": "#F2C14E",
+    "chu_tren_nut": "#5A0507"
+  },
+  "phong_chu": {
+    "tieu_de": "PlayfairDisplay-900.ttf",
+    "noi_dung": "BeVietnamPro-500.ttf",
+    "chu_hoa_tieu_de": false
+  },
+  "nen": {
+    "kieu": "may"
+  },
+  "the": {
+    "bo_goc": 16,
+    "vien": 2,
+    "bong": "phat-sang",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "phong-to",
+    "chuyen_canh": "mo-dan",
+    "nhip": "vua",
+    "zoom_anh": true,
+    "nay_so": false
+  },
+  "phu_de": {
+    "kieu": "vien",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#5A0507",
+    "chu": "#FFF4D6",
+    "to": "#F2C14E",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "giua",
+    "le": 72,
+    "mau": "khung-anh"
+  },
+  "noi_dung": {
+    "giong_van": "Rộn ràng, chúc tụng, ấm áp",
+    "nhip_cau": "vua",
+    "emoji": true,
+    "mo_dau_mau": [
+      "Quà Tết ý nghĩa dưới {gia}.",
+      "Năm mới, sắm gì cho cả nhà?"
+    ],
+    "ket_mau": "Chúc cả nhà năm mới nhiều may mắn!",
+    "tranh": []
+  }
+}

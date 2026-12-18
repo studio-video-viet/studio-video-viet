@@ -1,0 +1,61 @@
+{
+  "ten": "vi-du-cong-cu",
+  "tieu_de": "Công cụ này làm X trong 5 phút",
+  "cong_cu": "Tên công cụ",
+  "link": "github.com/ten-tac-gia/ten-cong-cu",
+  "bia": {
+    "chu": "Làm X trong 5 phút, miễn phí",
+    "nhan": "MIỄN PHÍ",
+    "anh": ""
+  },
+  "canh": [
+    {
+      "loai": "mo-dau",
+      "chu": "Bạn còn làm X bằng tay?",
+      "tu_nhan": ["tay?"],
+      "loi": "Bạn vẫn còn làm X bằng tay à? Có cách nhanh hơn nhiều."
+    },
+    {
+      "loai": "noi",
+      "chu": "Tên công cụ là gì?",
+      "loi": "Đây là <tên công cụ>, một công cụ miễn phí giúp bạn làm X."
+    },
+    {
+      "loai": "anh",
+      "chu": "Trang chính thức",
+      "anh": "anh/trang-chu.png",
+      "link": "github.com/ten-tac-gia/ten-cong-cu",
+      "khung_chu": "Star",
+      "loi": "Trang chính thức đây. Mình để link ngay trên màn hình."
+    },
+    {
+      "loai": "danh-sach",
+      "chu": "Làm được gì?",
+      "y": [
+        {"chu": "Việc thứ nhất", "khi": "Một"},
+        {"chu": "Việc thứ hai", "khi": "Hai"},
+        {"chu": "Việc thứ ba", "khi": "Ba"}
+      ],
+      "loi": "Nó làm được ba việc chính. Một, ... Hai, ... Ba, ..."
+    },
+    {
+      "loai": "con-so",
+      "so": 26300,
+      "so_chu": "26,3k",
+      "don_vi": "sao trên GitHub",
+      "chu": "Rất nhiều người đang dùng",
+      "loi": "Dự án đã có hơn hai mươi sáu nghìn sao trên Gít Hấp.",
+      "phu_de": "Dự án đã có hơn 26 nghìn sao trên GitHub."
+    },
+    {
+      "loai": "noi",
+      "chu": "Hợp với ai?",
+      "loi": "Công cụ này hợp nhất với ..."
+    },
+    {
+      "loai": "ket",
+      "chu": "Theo dõi để xem công cụ tiếp theo",
+      "loi": "Theo dõi kênh để xem thêm công cụ hay nhé."
+    }
+  ]
+}

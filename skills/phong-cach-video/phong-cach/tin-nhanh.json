@@ -1,0 +1,77 @@
+{
+  "phien_ban": 1,
+  "id": "tin-nhanh",
+  "ten": "Tin Nhanh",
+  "nhom": "chu-de",
+  "mo_ta": "Băng chữ chạy, nhãn TIN NÓNG đỏ, xanh đậm và trắng. Như bản tin truyền hình.",
+  "hop_voi": [
+    "tin tức",
+    "cập nhật",
+    "ra mắt",
+    "sự kiện",
+    "xu hướng",
+    "AI mới"
+  ],
+  "khong_hop": [],
+  "mau": {
+    "nen": "#0A1F44",
+    "nen2": "#0F2A5C",
+    "chu": "#FFFFFF",
+    "chu_phu": "#B6C3DA",
+    "nhan": "#E11D2E",
+    "chu_tren_nhan": "#FFFFFF",
+    "phu": "#FFFFFF",
+    "chu_tren_phu": "#111111",
+    "khung": "#E11D2E",
+    "nut": "#FFD60A",
+    "chu_tren_nut": "#0A1F44"
+  },
+  "phong_chu": {
+    "tieu_de": "Oswald-700.ttf",
+    "noi_dung": "Inter-500.ttf",
+    "chu_hoa_tieu_de": true
+  },
+  "nen": {
+    "kieu": "soc-cheo"
+  },
+  "the": {
+    "bo_goc": 4,
+    "vien": 0,
+    "bong": "cung",
+    "nghieng": 0
+  },
+  "chuyen_dong": {
+    "vao": "truot-ngang",
+    "chuyen_canh": "lia",
+    "nhip": "nhanh",
+    "zoom_anh": false,
+    "nay_so": true
+  },
+  "phu_de": {
+    "kieu": "hop",
+    "vi_tri": "duoi",
+    "chu_hoa": false,
+    "nen": "#E11D2E",
+    "chu": "#FFFFFF",
+    "to": "#FFD60A",
+    "so_tu_moi_dong": 5
+  },
+  "bo_cuc": {
+    "can": "trai",
+    "le": 56,
+    "mau": "ban-tin"
+  },
+  "noi_dung": {
+    "giong_van": "Khách quan, nhanh, như phát thanh viên",
+    "nhip_cau": "ngan",
+    "emoji": false,
+    "mo_dau_mau": [
+      "Tin nóng: {chu_de} vừa ra mắt.",
+      "Điều gì vừa xảy ra với {chu_de}?"
+    ],
+    "ket_mau": "Theo dõi để cập nhật mỗi ngày.",
+    "tranh": [
+      "tin chưa kiểm chứng"
+    ]
+  }
+}
