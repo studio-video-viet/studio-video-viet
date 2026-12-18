@@ -15,3 +15,8 @@ cau-hinh/*.yaml
 **/du-an/*/kich-ban.json.bak
 nhac-nen/
 khung_*.jpg
+dong-co/video-ban-hang/vi-du/demo/anh/
+dong-co/video-ban-hang/vi-du/demo/giong/
+dong-co/video-ban-hang/vi-du/demo/kich-ban.json
+dong-co/video-ban-hang/vi-du/demo/*.mp4
+dong-co/video-ban-hang/vi-du/demo/*.jpg

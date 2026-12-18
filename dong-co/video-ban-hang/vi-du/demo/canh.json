@@ -1,0 +1,22 @@
+{
+ "ten": "demo-coc-giu-nhiet",
+ "giong": "hai-dang",
+ "toc_do": 1.1,
+ "canh": [
+  {"anh": "coc-1.jpg", "cat": [0, 0, 1080, 1080],
+   "tieu_de": "Cà phê nóng cả buổi", "phu_de": "chỉ cần một chiếc cốc",
+   "loi": "Gửi ai mê cà phê nóng, chỉ cần một chiếc cốc giữ nhiệt là đủ.",
+   "mau_chu": "#0d2a6b"},
+  {"anh": "coc-2.jpg", "cat": [0, 0, 1080, 1080],
+   "tieu_de": "Pha xong là nguội?", "phu_de": "họp xong cốc đã lạnh ngắt",
+   "loi": "Pha xong đi họp, quay lại cốc đã nguội ngắt. Quen lắm đúng không?",
+   "mau_chu": "#0d2a6b"},
+  {"anh": "coc-3.jpg", "cat": [0, 0, 1080, 1080],
+   "tieu_de": "Đây là video mẫu", "phu_de": "thay ảnh và lời của bạn",
+   "loi": "Đây là video mẫu. Thay ảnh và lời trong canh.json là xong nha.",
+   "mau_chu": "#0d2a6b"}
+ ],
+ "bia": {"dong_1": "CÀ PHÊ NÓNG CẢ BUỔI", "dong_2": "chỉ cần một chiếc cốc",
+         "nhan_do": "Video mẫu", "nhan_duoi": "Thay bằng sản phẩm của bạn",
+         "mau_chu": "#0d2a6b"}
+}

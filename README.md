@@ -10,25 +10,42 @@ Bộ công cụ mã nguồn mở để làm **video dọc 9:16 tiếng Việt** 
 
 Công cụ chỉ dựng video. Việc đăng bài luôn do bạn tự bấm.
 
-## Cài đặt (Windows, khoảng 10 phút)
+## Bắt đầu nhanh (Windows, khoảng 10 phút)
 
-Cần: Python 3.11, ffmpeg, (tùy chọn) Node 20+ cho xưởng hoạt hình. Ổ đĩa trống khoảng 8 GB cho model giọng.
+Cần Windows 10/11 và khoảng 8 GB ổ trống cho model giọng. Không cần card đồ họa.
+
+**Bước 1. Cài công cụ** (mở PowerShell, chạy xong thì đóng và mở lại PowerShell):
 
 ```powershell
-winget install Python.Python.3.11 Gyan.FFmpeg OpenJS.NodeJS.LTS
-git clone <địa chỉ repo này>
+winget install Git.Git Python.Python.3.11 Gyan.FFmpeg OpenJS.NodeJS.LTS
+```
+
+**Bước 2. Tải repo và cài:**
+
+```powershell
+git clone https://github.com/studio-video-viet/studio-video-viet.git
 cd studio-video-viet
 powershell -ExecutionPolicy Bypass -File cai-dat\install.ps1
 ```
 
+**Bước 3. Dựng video mẫu:**
+
+```powershell
+powershell -ExecutionPolicy Bypass -File chay-thu.ps1
+```
+
+Lần đầu máy sẽ tải model giọng (vài GB), các lần sau dựng video 10 giây mất khoảng 1 phút trên CPU. Video ra ở `dong-co\video-ban-hang\vi-du\demo\`.
+
 Chép `cau-hinh\brand.example.yaml` thành `cau-hinh\brand.yaml` rồi điền tên kênh, màu, hashtag của bạn (file này không được đưa lên git).
 
-## Video đầu tiên
+macOS/Linux: chưa có script cài, cài tay Python 3.11, ffmpeg rồi `pip install -r skills/giong-doc/requirements.txt pillow numpy`.
+
+## Làm video của bạn
 
 **Video bán hàng** (xem đầy đủ ở `dong-co/video-ban-hang/HUONG-DAN.md`):
 
-1. Tạo `dong-co\video-ban-hang\du-an\<ten-sp>\anh\` và bỏ 5–10 ảnh chụp màn hình trang sản phẩm vào.
-2. Viết `canh.json` theo mẫu `vi-du-canh.json`.
+1. Chép thư mục `dong-co\video-ban-hang\vi-du\demo` thành `dong-co\video-ban-hang\du-an\<ten-sp>`.
+2. Bỏ ảnh sản phẩm của bạn vào `anh\`, sửa `canh.json` (tên ảnh, vùng cắt `cat`, lời đọc). Mẫu đầy đủ hơn: `vi-du-canh.json`.
 3. Chạy:
 
 ```powershell
@@ -43,6 +60,7 @@ cd dong-co\video-ban-hang
 ## Cấu trúc
 
 ```
+chay-thu.ps1          dựng video mẫu để kiểm tra máy
 cai-dat/              install.ps1
 cau-hinh/             brand.example.yaml
 dong-co/
